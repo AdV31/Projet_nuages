@@ -8,6 +8,7 @@ Dans le répertoire "enseignant":
 - un notebook non fonctionnel où apparaissent tous les éléments nécessaire à la construction du jeu de données.
 
 Dans le répertoire "stagiaire" :
+- un notebook presentation_classification qui sert de support à une présentation de la classification des nuages de l'OMM 
 - un notebook annotation_images permettant d'annoter en équipe les images
 - un notebook apprentissage_machine permettant d'entraîner des réseaux de neurones à faire des prédictions et de les visualiser.
 
