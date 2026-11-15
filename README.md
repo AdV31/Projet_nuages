@@ -1,4 +1,4 @@
-# intro-ia-secondes-2025
+# classification-des-nuages-ENM-2025
 
 Séance de découverte de l'apprentissage supervisé à partir de notebooks.
 
