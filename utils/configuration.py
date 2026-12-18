@@ -67,17 +67,17 @@ value_to_color = {
  
 group2sheets = {0: 'https://docs.google.com/spreadsheets/d/1sjvrkLMEY0YXAyXU9Ad8i49J29jCmKkJb85T2pZ2CS8',
                 1: 'https://docs.google.com/spreadsheets/d/1sjvrkLMEY0YXAyXU9Ad8i49J29jCmKkJb85T2pZ2CS8',
-                2: 'https://docs.google.com/spreadsheets/d/1Npi7H-Y-P60QBODOL8Q5ArQHr5dIn9mOuYv67LLHcNE',
-                3: 'https://docs.google.com/spreadsheets/d/1I_ZwJrPt1AO_tQJSX2JBreFFhAlsF7kITH9p_1gDhks',
-                4: 'https://docs.google.com/spreadsheets/d/1e1LnjbLKoZ_JxYfGLu1nFIQWyioNt4AV_Y9C1CUqiWI',
-                5: 'https://docs.google.com/spreadsheets/d/1unaaeXdGVdC_1JMMVSBUgxc6vdrJzE16lTiP6OBEl04',
-                6: 'https://docs.google.com/spreadsheets/d/1odXOBEiNbFQ48NALzTEmCs7LDlBHWARdsivL8rO47fw',
-                7: 'https://docs.google.com/spreadsheets/d/1v7gJmdK1AqMelBRaksIcrIN_mDjobH8wxMxfLbiKlS8',
-                8: 'https://docs.google.com/spreadsheets/d/1chlVgydwqpQYq44ynEWX_I0QVtWsUaYfwqVSptTD-dA',
-                9: 'https://docs.google.com/spreadsheets/d/1x295asse_gh31-EzXQYFUSIkpbLe-hvYwWAxyr1c_ag',
-                10: 'https://docs.google.com/spreadsheets/d/1QKZuVjBd1SOmAZvg1zA4vnzLnh8DXVzDouwA941WB2I',
-                11: 'https://docs.google.com/spreadsheets/d/1oNurDfrYvCr0hnawUz432Dyh8Mkunk820GiDoa1Sz_E',
-                12: 'https://docs.google.com/spreadsheets/d/1EgmnmcX8jMXZmz6s_-oW473FnuT3HgPjlSnqCcJTrP4',
-                13 : 'https://docs.google.com/spreadsheets/d/1KT4RXpX3FkR2APlGXhD54euEpPWHbFZKrxoWdFzeqog'}
+                2: 'https://docs.google.com/spreadsheets/d/10ccyE-rO35gSN2lWuFD7SmTOpcTnK5nVkesnWKZjgMs',
+                3: 'https://docs.google.com/spreadsheets/d/1k5ROcELGPuDJnf8WT_lEAeFrzRsZPZJULaGuwKNDLV0',
+                4: 'https://docs.google.com/spreadsheets/d/1B43CI5qhQDMF3FGweE9tqkmx29r3jGxkhBgFMvDh8DU',
+                5: 'https://docs.google.com/spreadsheets/d/1sECpmQYfuQsD-N-Y0XaLdipgNulHXU_VIE2pUR-GOJY',
+                6: 'https://docs.google.com/spreadsheets/d/1HkSLqTcxbfDqOQMfV1PkC5s5BjNxJXHJRAcSUcsQKak',
+                7: 'https://docs.google.com/spreadsheets/d/1WRPe1T-JDuW28ogI0qjhnhYmI5BZMHcVVpsv76ltY1k',
+                8: 'https://docs.google.com/spreadsheets/d/1fxbk6yRzi-k0WBRytEhNSq9fzUsUwI8t7injl3J-hng',
+                9: 'https://docs.google.com/spreadsheets/d/1SwN1HHdUU3_KqB9lK2Fqmgr0JAGZTAgk97HsVSb8umQ',
+                10: 'https://docs.google.com/spreadsheets/d/1mxh88fKnNHSb4SM-EkoT78sSVZUd53mjntVF1S-SYZ8',
+                11: 'https://docs.google.com/spreadsheets/d/18UAbDCORQ0dV_Qgjlp3iSZ9ix46b81kb0w2QOMBZvXI',
+                12: 'https://docs.google.com/spreadsheets/d/1hSJ67q_J-qH0ttM8scvrrkNQW1z4FSfKcVJNUCwIN7k',
+                13: 'https://docs.google.com/spreadsheets/d/1m9AnwApWhNr2it65avNLM4Pn-d29hBgttncTlCA-JMM'}
 
 
